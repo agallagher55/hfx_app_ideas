@@ -1,5 +1,5 @@
-Map-oriented web products big cities have that Halifax would benefit from
-1) Construction, road closures, and “what changed today” alerts
+### Map-oriented web products big cities have that Halifax would benefit from
+## 1) Construction, road closures, and “what changed today” alerts
 
 Why Halifax needs it: People ask for road closure and construction alerts so they can plan routes.
 What the product is: A map of active and upcoming closures, lane reductions, detours, and major project timelines, with push or email alerts by neighborhood or commute route.
@@ -16,7 +16,7 @@ Sponsorships from nearby businesses affected by detours (“we’re still open�
 
 B2B: dashboards for delivery companies, trades, and contractors
 
-2) Winter ops: plow routes, sidewalk clearing, transit snow plan, service impacts
+## 2) Winter ops: plow routes, sidewalk clearing, transit snow plan, service impacts
 
 Why Halifax needs it: Snow plan and detours create confusion and people want clearer, consolidated info.
 What the product is: A winter map combining plow priority routes, last-cleared timestamps (if available), sidewalk contract areas, and transit detours.
@@ -31,7 +31,7 @@ Paid “commuter tier” for saved routes + “will my stop move?” notificatio
 
 B2B: property managers, campuses, and large employers who need operational visibility
 
-3) Parking reality map: zones, rules, pay stations, garages, overnight options
+## 3) Parking reality map: zones, rules, pay stations, garages, overnight options
 
 Why Halifax needs it: Parking rules and payment are confusing and people want a better way to answer “can I park here right now?”
 What the product is: A map that shows whether you can park somewhere at the current time, including cost, time limits, overnight rules, and nearby alternatives.
@@ -46,7 +46,7 @@ Affiliate or referral partnerships with lots and garages (where allowed)
 
 Premium: event mode (game nights), reminders, saved car location
 
-4) Civic safety and “what’s happening” map
+## 4) Civic safety and “what’s happening” map
 
 What the product is: A single map layering crime, road safety, traffic incidents, lighting complaints, and near-miss intersections.
 Data to aggregate:
@@ -60,7 +60,7 @@ B2B trend dashboards for insurance, property managers, or local orgs (aggregate 
 
 Sponsorships from safety programs and community organizations
 
-5) Housing and development “truth map”
+## 5) Housing and development “truth map”
 
 Why Halifax needs it: Housing and development impacts are constant topics, and people struggle to understand what is being built and where.
 What the product is: A map showing permits, timelines, major projects, zoning context, and “what’s changing in my neighborhood,” with watchlists and alerts.
@@ -75,7 +75,7 @@ Prosumer tier: permit watchlists, neighborhood alerts, saved searches
 
 B2B: trades, suppliers, realtors, movers (lead gen and market intelligence)
 
-6) 311 issues map with “time-to-fix” and accountability
+## 6) 311 issues map with “time-to-fix” and accountability
 
 What the product is: A map of 311 issues (potholes, streetlights, missed pickup reports) with response-time trends by neighborhood.
 Data to aggregate:
